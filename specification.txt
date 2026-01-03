@@ -1,10 +1,18 @@
-I need a program that reads a file (the input file) containing lines that are prefixed with "YYYYMMDD.txt:". The YYYYMMDD represent year, month and date. I want to put the lines that correspond to a single week (starting on Monday) into a separate file that has the filename weekly-YYYYMMDD.txt, where YYYYMMDD is the Monday. This file should have the string "Week of YYYYMMDD", and the contents will be the lines from the input file that correspond to the specific date.
+I need a program that reads a file (the input file) containing lines that are
+prefixed with "YYYYMMDD.txt:". The YYYYMMDD represent year, month and date. I
+want to put the lines that correspond to a single week (starting on Monday)
+into a separate file that has the filename weekly-YYYYMMDD.txt, where YYYYMMDD
+is the Monday. This file should have the string "Week of YYYYMMDD", and the
+contents will be the lines from the input file that correspond to the specific
+date.
 
 Requirements:
 - Input: file containing lines that are prefixed with YYYYMMDD.
-- Output: a set of files that have the filename weekly-YYYYMMDD.txt, containing the lines from the input file that correspond with this week
+- Output: a set of files that have the filename weekly-YYYYMMDD.txt, containing
+  the lines from the input file that correspond with this week
 
 Technical:
 - Python 3.10+
-- If possible, make the weekly file use a templating engine, but this isn't necessary
+- If possible, make the weekly file use a templating engine, but this isn't
+  necessary
 - Needs to be robust if days are missing from the first file
